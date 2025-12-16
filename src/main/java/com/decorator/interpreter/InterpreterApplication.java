@@ -7,4 +7,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class InterpreterApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(InterpreterApplication.class, args
+        SpringApplication.run(InterpreterApplication.class, args);
+    }
+
+}
